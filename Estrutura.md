@@ -22,6 +22,7 @@ Estrutura prevista para o final do projeto, constando as alterações que já fo
   - Área de criação, edição e autorização de usuários
   - Área de visualização e emissão de certificados
   - Área de edição do evento
+  - Área de avaliação de artigos
 
 ## Back
 - Verificação de usuário e senha no banco de dados (Constando o tipo do usuário)
@@ -39,3 +40,4 @@ Estrutura prevista para o final do projeto, constando as alterações que já fo
   - Edição de eventos.
 - Sistema de autorização de registros.
 - Sistema de avaliação de artigos.
+- Sistema de emissão e impressão de certificados.
