@@ -9,8 +9,8 @@ Estrutura prevista para o final do projeto, constando as alterações que já fo
  - Registro de palestrante
  - Registro de avaliador
  - Registro de organizador
-  - Área do visualização e edição do Perfil
-  - Área de envio de Artigos
+   - Área do visualização e edição do Perfil
+   - Área de envio de Artigos
 
 ### O que falta
  - Melhoria nos registros
