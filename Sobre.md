@@ -1,0 +1,1 @@
+O SAOE - Sistema Administrativo de Organização de Eventos - é um software Open Source voltado para o desenvolvimento e organização de eventos acadêmicos. No momento ele ainda está em fase de desenvolvimento e os recursos não estão completamente ativos, porém em breve ele estará funcionando corretamente.
